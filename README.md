@@ -62,7 +62,7 @@ On **your own** pages, embed the pure player card instead:
 
 ## License
 
-Proprietary. **Copyright (c) 2026 Sven Hotzkow — all rights reserved.**
+Polyform Noncommercial 1.0.0 - Copyright (c) 2026 Sven Hotzkow
 "Afterlife" is a work trademark (Werkmarke) of Sven Hotzkow. No open-source license is granted;
 redistribution or upload of the audio without prior written permission is prohibited.
 See [LICENSE](LICENSE).
